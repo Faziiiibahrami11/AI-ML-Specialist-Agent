@@ -1,77 +1,90 @@
-# Local AI Assistant 🤖
+# AI & ML Specialist Agent
 
-A simple local AI assistant developed using Python and Ollama, powered by the Qwen2.5 1.5B language model.
+A Local AI Assistant specialized in Artificial Intelligence and Machine Learning, built with Python and powered by Qwen2.5 1.5B through Ollama.
 
-## 📌 Project Overview
+## Features
 
-This project is an interactive AI assistant that runs locally on a computer. It uses the Ollama platform to communicate with the Qwen2.5 model and generate responses to user questions.
+- **Local AI Interaction:** Chat with a locally running Qwen2.5 model.
+- **Conversation Memory:** Save and load conversation history.
+- **Dataset Analysis:** Analyze CSV datasets using Pandas.
+- **AI-Powered Insights:** Generate natural-language interpretations of dataset reports.
+- **Error Handling:** Handle missing files and execution errors.
 
-The main goal of this project is to build and run a lightweight local AI assistant using Python.
-
-## 🧠 AI Model
-
-- **Model:** Qwen2.5
-- **Parameters:** 1.5 Billion (1.5B)
-- **Quantization:** Q4_K_M
-- **Context Length:** 512 tokens (configured in the Python application)
-
-## 🛠 Technologies Used
+## Technologies Used
 
 - Python
 - Ollama
 - Qwen2.5 1.5B
+- Pandas
+- JSON
 
-## ✨ Features
-
-- Runs AI locally without using a cloud-based AI API
-- Answers user questions
-- Supports English and Persian input
-- Interactive command-line interface
-- Configurable context length and generation settings
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
-Local_AI_Project/
+AI-ML-Specialist-Agent/
 │
+├── agent.py
 ├── local_ai.py
+├── memory.py
+├── dataset_analyzer.py
+├── students.csv
 ├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
-## ⚙️ Installation and Setup
+## Installation
 
-### 1. Install Ollama
+1. Clone the repository:
 
-Download and install Ollama from:
+```bash
+git clone https://github.com/Faziiiibahrami11/AI-ML-Specialist-Agent.git
+```
 
-https://ollama.com/
+2. Navigate to the project directory:
 
-### 2. Download the AI Model
+```bash
+cd AI-ML-Specialist-Agent
+```
 
-Run the following command:
+3. Create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+4. Install dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+5. Make sure Ollama is installed and the Qwen2.5 1.5B model is available:
 
 ```bash
 ollama pull qwen2.5:1.5b
 ```
 
-### 3. Install Python Dependencies
+6. Run the agent:
 
 ```bash
-pip install -r requirements.txt
+python agent.py
 ```
 
-### 4. Run the Application
+## Dataset Analysis
 
-```bash
-python local_ai.py
+To analyze a CSV dataset, use:
+
+```text
+/analyze students.csv
 ```
 
-## 🧪 Testing
+The agent generates a dataset report and provides an AI-powered interpretation.
 
-The application was tested with English and Persian questions to evaluate its response generation and local execution.
+## Project Status
 
-## 👩‍💻 Author
+Developed as a practical Python project exploring local AI assistants, conversation memory, and dataset analysis.
 
-Developed as part of an AI and Python internship project.
+## Author
+
+Faezeh Bahrami rad
